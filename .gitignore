@@ -1,0 +1,25 @@
+# Data
+data/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.json
+*.pkl
+*.db
+*.sqlite
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
